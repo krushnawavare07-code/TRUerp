@@ -1,0 +1,62 @@
+*{
+    margin:0;
+    padding:0;
+    box-sizing:border-box;
+    font-family: 'Segoe UI', sans-serif;
+}
+
+/* FULL SCREEN BACKGROUND */
+body{
+    height:100vh;
+    background:url("images/factory.jpg") no-repeat center center/cover;
+    display:flex;
+    align-items:center;
+    justify-content:flex-end; /* pushes card to right */
+}
+
+/* LOGIN CARD */
+.login-container{
+    width:380px;
+    background:white;
+    padding:40px;
+    border-radius:12px;
+    margin-right:8%;
+    
+    /* BEAUTIFUL SHADOW */
+    box-shadow:0 20px 60px rgba(0,0,0,0.3);
+}
+
+/* LOGO */
+.logo{
+    display:block;
+    margin:0 auto 20px;
+    width:140px;
+}
+
+/* INPUT DESIGN */
+input{
+    width:100%;
+    padding:14px;
+    margin-top:15px;
+    border-radius:6px;
+    border:1px solid #ccc;
+    font-size:15px;
+}
+
+/* BLUE BUTTON */
+button{
+    width:100%;
+    padding:14px;
+    margin-top:20px;
+    border:none;
+    border-radius:6px;
+    background:#2b63b7;
+    color:white;
+    font-size:16px;
+    cursor:pointer;
+    transition:.3s;
+}
+
+button:hover{
+    background:#1f4e94;
+}
